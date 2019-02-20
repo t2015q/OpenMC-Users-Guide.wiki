@@ -1,6 +1,6 @@
 教程我已经编好了，打算今年六月份发布。<br>
 
-<strong>如有问题，欢迎发布 [ issues.](https://github.com/t2015q/OpenMC-Users-Guide/issues)</strong>
+<strong>如有问题，欢迎发布 [ issues.](https://github.com/t2015q/OpenMC-Users-Guide/issues)</strong><br>
 
 
 
