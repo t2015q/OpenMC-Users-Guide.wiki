@@ -4,7 +4,7 @@
 ## 二维剖面图
 默认情况下，openmc.Plot创建实例时，表示会创建剖面图。一般来情况您需要确定图形的中心点（Plot.origin），每个方向上绘图的宽度，以及每个方向上使用的像素（Plot.pixels）。例如，在一个平行z轴的x y平面上，以（5.0,2.0,3.0）为中心，宽度为（50.，50。）和400x400像素的剖面图：<br>
 > <strong>plot1 = openmc.Plot( ) <br>
-> plot1.origin = (5.0, 2.0, 3.0) <br>
+> plot1.origin = ( 5.0, 2.0, 3.0 ) <br>
 > plot1.width = (50., 50.) <br>
 > plot1.pixels = (400, 400) </strong><br><br> 
 
@@ -19,7 +19,7 @@
 > <strong>plot1.colors = { water: (0, 0, 255),clad: (0, 0, 0) }<br><br></strong>
 
 完成创建openmc.Plot实例后，需要将它们分配给openmc.Plots集合并将其导出到XML：<br>
-> <strong>plots = openmc.Plots([plot1, plot2, plot3])</strong>.....<strong> plots集合里有三个实例 </strong> <br>
+> <strong>plots = openmc.Plots( [ plot1, plot2, plot3 ] )</strong>.....<strong> plots集合里有三个实例 </strong> <br>
 <strong>plots.export_to_xml( )<br></strong>
 
 <strong>或者这样表示 :</strong><br>
