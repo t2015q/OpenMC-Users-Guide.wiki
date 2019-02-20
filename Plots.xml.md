@@ -2,7 +2,7 @@
   几何绘图模式需要[plots.xml](https://openmc.readthedocs.io/en/latest/io_formats/plots.html#io-plots)文件的存在，该文件会指示应创建哪些绘图。<br>
   要创建此文件，需要借助python API创建一个或多个openmc.plot 实例，将它们添加到openmc.Plots集合中，然后使用该 Plots.export_to_xml转换成plots.xml文件。
 ## 二维剖面图
-默认情况下，openmc.Plot创建实例时，表示会创建剖面图。一般来情况您需要确定图形的中心点（Plot.origin），每个方向上绘图的宽度，以及每个方向上使用的像素（Plot.pixels）。例如，在一个平行z轴的x y平面上，以（5.0,2.0,3.0）为中心，宽度为（50.，50。）和400x400像素的剖面图：<br>
+默认情况下，openmc.Plot创建实例时，表示会创建剖面图。一般来情况您需要确定图形的中心点（Plot.origin），每个方向上绘图的宽度，以及每个方向上使用的像素（Plot.pixels）。例如，在一个平行z轴的x y平面上，以（5.0,2.0,3.0）为中心，宽度为（50.，50.)和400x400像素的剖面图：<br>
 > <strong>plot1 = openmc.Plot( ) <br>
 > plot1.origin = ( 5.0, 2.0, 3.0 ) <br>
 > plot1.width = (50., 50.) <br>
