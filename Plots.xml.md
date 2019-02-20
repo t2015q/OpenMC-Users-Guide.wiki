@@ -8,7 +8,7 @@
 > plot1.width = (50., 50.) <br>
 > plot1.pixels = (400, 400) </strong><br><br> 
 
-<strong>注意 :</strong> openmc.Plot创建实例时，还默认于xy平面上成图;为图形着色时，默认每个栅元（cells）；颜色为随机分配。因此，如果您希望在xz平面上观察视图，并且着色时选择材料(material)，请更改Plot.basis 和 Plot.color_by属性：<br>
+<strong>注意 :</strong> openmc.Plot创建实例时，还默认xy平面上成图;为图形着色时，默认每一个栅元（cells）；颜色为随机分配。因此，如果您希望在xz平面上观察视图，并且着色时选择材料(material)，请更改Plot.basis 和 Plot.color_by 属性：<br>
 > <strong>plot1.basis = 'xz' <br>
 > plot1.color_by = 'material' <br> <br></strong>
 
