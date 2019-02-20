@@ -26,7 +26,7 @@ plots += [plot2, plot3]<br>
 plots.export_to_xml( )<br><br>
 
 
-若您已经执行了openmc的输入卡文件（.py）,或已经拥有plot.xml文件，要生成图形，只需使用命令行标志（-p）运行openmc可执行文件 –plots.xml。完成后，您将拥有一个或多个 .ppm文件。<br>
+若您已经执行了openmc的输入卡文件（.py）,或已经拥有plot.xml文件，要生成图形，只需使用命令行标志（-p）运行openmc可执行文件 –plots.xml。完成后，您将拥有一个或多个 .ppm文件。<br><br>
  <strong>在该文件夹下打开终端： openmc   -p </strong><br><br>
 
 在某些Linux发行版中，这些.ppm文件可以在本机中查看。如果您发现无法在系统上打开它们（windows默认打不开），您可能需要考虑将它们转换为其他格式（.png）。convert命令在大多数Linux发行版中可用的,它是ImageMagick包的一部分，可以轻松完成此操作 。（如果convert 命令使用不了，您需安装这个程序：sudo  apt  install  imagemagick ）<br>
