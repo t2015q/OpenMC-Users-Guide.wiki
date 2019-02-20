@@ -44,4 +44,4 @@ vox_plot.pixels = (400, 400, 200)<br><br>
 安装VTK:  conda  install  vtk  <br>
 安装ParaView:  sudo  apt-get  install  paraview  <br>
 
-<strong>注意 :</strong>如果您定义的像素太高，程序（Visit，ParaView）运行图形文件将变得过于吃力。因此，如果您想要一个能够平滑渲染的精确图像，建议Z轴方向上的像素低一点。 </br>
+<strong>注意 : </strong>如果您定义的像素太高，程序（Visit，ParaView）运行图形文件将变得过于吃力。因此，如果您想要一个能够平滑渲染的精确图像，建议Z轴方向上的像素低一点。 </br>
