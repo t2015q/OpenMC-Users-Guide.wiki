@@ -13,4 +13,5 @@
 请访问openMC的<a href="https://openmc.mcs.anl.gov/other-data-libraries">新网站:</a>
    可以下载到openMC可执行的JEFF3.2数据库,不过需要代理。<br><br>
 2019.2.20 添加 <a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Plots.xml">plots.xml </a>
-可视化教程。其他部分敬请等待，特此告知。<br>
+可视化教程。<br>
+2019.2.21 添加Material.xml教程。其他部分敬请等待，特此告知。<br>
