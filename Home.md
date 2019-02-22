@@ -1,6 +1,6 @@
 
 
-#### 如果你是Github的用户，请帮我点个赞，按一下>>>><strong>[Star](https://github.com/t2015q/OpenMC-Users-Guide/stargazers)</strong><<<<<br>
+#### 如果你是Github的用户，请帮我按个赞，谢谢>>>><strong>[Star](https://github.com/t2015q/OpenMC-Users-Guide/stargazers)</strong><<<<<br>
 
 
 
