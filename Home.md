@@ -1,4 +1,3 @@
-教程我已经编好了，打算今年六月份发布。<br>
 
 
 #### 如果你是Github的用户，请帮我点个赞，按一下>>>><strong>[Star](https://github.com/t2015q/OpenMC-Users-Guide/stargazers)</strong><<<<<br>
