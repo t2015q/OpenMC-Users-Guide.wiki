@@ -1,1 +1,1 @@
-有问题请联系我的电子邮箱：ctgu2015@gmail.com 或者直接发布Issues。
+有任何问题，欢迎发布 [ issues.](https://github.com/t2015q/OpenMC-Users-Guide/issues)
