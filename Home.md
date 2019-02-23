@@ -6,9 +6,7 @@
 
 
 <h1>日记</h1>
-   保罗在2019.2.13这段时间对openmc的脚本做了一些改进，其中删除了“openmc-get-*”的脚本，不过用户不必担心，可通过此
-<a href="https://github.com/openmc-dev/data">脚本</a>
-实现功能。<br><br>
+   保罗在2019.2.13这段时间对openmc的脚本做了一些改进，其中删除了“openmc-get-*”的脚本，不过用户不必担心，这些更改只会用在更高版本中，0.10.0不会影响。<br><br>
 请访问openMC的<a href="https://openmc.mcs.anl.gov/other-data-libraries">新网站:</a>
    可以下载到openMC可执行的JEFF3.2数据库,不过需要代理。<br><br>
 2019.2.20 添加 <a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Plots.xml">plots.xml </a>
