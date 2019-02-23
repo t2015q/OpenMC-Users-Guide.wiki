@@ -9,7 +9,7 @@
    保罗在2019.2.13这段时间对openmc的脚本做了一些改进，其中删除了“openmc-get-*”的脚本，不过用户不必担心，这些更改只会用在更高版本中，0.10.0不会影响。<br><br>
 请访问openMC的<a href="https://openmc.mcs.anl.gov/other-data-libraries">新网站:</a>
    可以下载到openMC可执行的JEFF3.2数据库,不过需要代理。<br><br>
-2019.2.20 添加 <a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Plots.xml">plots.xml </a>
+2019.2.20 添加 <a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/7.-Plots.xml">plots.xml </a>
 可视化教程。<br>
 2019.2.21 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml">Material.xml</a> 教程。<br>
 2019.2.22  添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml">Geometry.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml">Settings.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml">Tallies.xml </a>教程。其他部分请耐心等待，特此告知。<br>
