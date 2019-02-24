@@ -13,4 +13,5 @@
 可视化教程。<br>
 2019.2.21 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml">Material.xml</a> 教程。<br>
 2019.2.22  添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml">Geometry.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml">Settings.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml">Tallies.xml </a>教程。<br>
-2019.2.24 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting">Troubleshooting</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library">Get Cross Sections Library </a>教程。其他部分请耐心等待，特此告知。
+2019.2.24 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting">Troubleshooting</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library">Get Cross Sections Library </a>教程。<br>
+### 其他部分请耐心等待，特此告知。
