@@ -85,6 +85,20 @@ OpenMC自0.10.0发布以来，为了适应光子传输能力以及运行耦合�
 ### 如果你使用JEFF数据库，请访问：
 下载需要代理：[JEFF3.2_2.x](https://openmc.mcs.anl.gov/other-data-libraries/)<br>
 
+##  JEFF  add_element('C',1) error
+openMC使用JEFF数据库来划分天然核素的时候，要注意一点：<br>
+当你打算划分碳的时候会报错：<br>
+>  
+        add_element('C',1) 
+        报错，提示无法划分这一元素
+
+我们必须改成：<br>
+> 
+        add_nuclide('C0',1)
+
+其他关于天然核素的问题我暂时没有发现。<br>
+NNDC数据库，可以正常使用此功能。 <br>
+
 
 # 未完，待续.......................
 
