@@ -80,7 +80,7 @@
 OpenMC自0.10.0发布以来，为了适应光子传输能力以及运行耦合中子、光子计算的能力，数据文件的格式做了改变。目前openMC 1.10.0分为1.0 和 2.x 版本，这就需要核数据库的格式与版本兼容，才能运行openMC。2.x版本的数据库将支持0.10.0即以上的版本。openMC 0.10.0早期发布时候是1.0版本，因为我用conda方法安装的openMC是1.0版本的，而使用源码编译openMC时候，就变成2.x版本了。可能conda上的openMC文件库，开发人员还没有改动吧。<br>
 
 ### 如果你使用NNDC数据库，请访问：
-下载需要代理：[NNDC_1.0](https://anl.app.box.com/s/a6sw2cep34wlz6b9i9jwiotaqoayxcxt)  [NNDC_2.x](https://anl.app.box.com/s/snrluuy79o2fffpvpng9bsuis5kl811d)<br>
+下载需要代理：[NNDC_1.0](https://anl.app.box.com/s/a6sw2cep34wlz6b9i9jwiotaqoayxcxt) 、 [NNDC_2.x](https://anl.app.box.com/s/snrluuy79o2fffpvpng9bsuis5kl811d)<br>
 
 ### 如果你使用JEFF数据库，请访问：
 下载需要代理：[JEFF3.2_2.x](https://openmc.mcs.anl.gov/other-data-libraries/)<br>
