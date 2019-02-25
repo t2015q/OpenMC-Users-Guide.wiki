@@ -69,7 +69,7 @@
                conda  list            显示conda程序列表
                conda  remove  hdf5    移除已经安装的hdf5
                conda  install  hdf5=1.10.1      安装1.10.1版本hadf5
-               再重新编译、安装OpenMC，这步应该会吧？不用我教了。
+               重新编译、安装OpenMC，这步应该会吧？不用我教了。
 
 ##  OpenMC的1.0和2.x版本
 当你运行OpenMC时候，发现如下错误：<br>
