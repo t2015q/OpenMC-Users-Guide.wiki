@@ -41,7 +41,7 @@
 寻找免费的Shadowsocks节点，请访问：[ss账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)<br><br>
 如何使用和下载Shadowsocks？请访问：[shadowsocks](https://github.com/shadowsocks/shadowsocks-windows/wiki/Shadowsocks-Windows-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)<br><br>
 
-## hdf5 error
+## HDF5 error
 当你完成openmc的编译与安装，尝试下载截面库的时候，发生了这样的错误：<br>
 > 
                tang@tang-VirtualBox:~$ openmc-get-nndc-data
