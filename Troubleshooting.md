@@ -41,6 +41,48 @@
 寻找免费的Shadowsocks节点，请访问：[ss账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)<br><br>
 如何使用和下载Shadowsocks？请访问：[shadowsocks](https://github.com/shadowsocks/shadowsocks-windows/wiki/Shadowsocks-Windows-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)<br><br>
 
+## hdf5 error
+当你完成openmc的编译与安装，尝试下载截面库的时候，发生了这样的错误：<br>
+> 
+               tang@tang-VirtualBox:~$ openmc-get-nndc-data
+               Warning! ***HDF5 library version mismatched error***
+               The HDF5 header files used to compile this application do not match
+               the version used by the HDF5 library to which this application is linked.
+               Data corruption or segmentation faults may occur if the application continues.
+               This can happen when an application was compiled by one version of HDF5 but
+               linked with a different version of static or shared HDF5 library.
+               You should recompile the application or check your shared library related
+               settings such as 'LD_LIBRARY_PATH'.
+               You can, at your own risk, disable this warning by setting the environment
+               variable 'HDF5_DISABLE_VERSION_CHECK' to a value of '1'.
+               Setting it to 2 or higher will suppress the warning messages totally.
+               Headers are 1.10.1, library is 1.10.2
+	       SUMMARY OF THE HDF5 CONFIGURATION
+	       =================================
+
+这是由于HDF5版本太高的缘故，需要重新编译HDF5和OpenMC。<br>
+我发现的是0.10.0版本的OpenMC支持hdf5版本不高于1.10.1<br>
+如何解决？<br>
+>   
+               你安装Anaconda时候，它自动帮你安装了HDF5了。
+               先检查一下conda列表，如果你hdf5在conda列表里，请移除它。
+               conda  list            显示conda程序列表
+               conda  remove  hdf5    移除已经安装的hdf5
+               conda  install  hdf5=1.10.1      安装1.10.1版本hadf5
+               再重新编译、安装OpenMC，这步应该会吧？不用我教了。
+
+##  OpenMC的1.0和2.x版本
+当你运行OpenMC时候，发现如下错误：
+> 
+          ERROR: HDF5 data format uses version 1.0 whereas your installation of OpenMC
+                 expects version 2.x data.
+
+OpenMC自0.10.0发布以来，新增加了光子传输能力以及运行耦合中子、光子计算的能力。为了适应新增加的功能，数据文件的格式做了改变。只要你拥有2.x版本的核数据库，您就可以模拟光子传输。2.x版本的数据库将支持0.10.0即以上的版本。openMC 0.10.0早期发布时候是1.0版本，因为我用conda方法安装的openMC就是1.0版本的，而使用源码编译openMC时候，就变成2.x版本的了。可能conda上的openMC文件库，开发人员还没有改动吧。
+
+### 如果你使用NNDC数据库，请访问：
+
+
+
 # 未完，待续.......................
 
 
