@@ -77,7 +77,7 @@
           ERROR: HDF5 data format uses version 1.0 whereas your installation of OpenMC
                  expects version 2.x data.
 
-OpenMC自0.10.0发布以来，新增加了光子传输能力以及运行耦合中子、光子计算的能力。为了适应新增加的功能，数据文件的格式做了改变。只要你拥有2.x版本的核数据库，您就可以模拟光子传输。2.x版本的数据库将支持0.10.0即以上的版本。openMC 0.10.0早期发布时候是1.0版本，因为我用conda方法安装的openMC就是1.0版本的，而使用源码编译openMC时候，就变成2.x版本的了。可能conda上的openMC文件库，开发人员还没有改动吧。<br>
+OpenMC自0.10.0发布以来，为了适应光子传输能力以及运行耦合中子、光子计算的能力，数据文件的格式做了改变。目前openMC 1.10.0分为1.0 和 2.x 版本，这就需要核数据库的格式与版本兼容，才能运行openMC。2.x版本的数据库将支持0.10.0即以上的版本。openMC 0.10.0早期发布时候是1.0版本，因为我用conda方法安装的openMC是1.0版本的，而使用源码编译openMC时候，就变成2.x版本了。可能conda上的openMC文件库，开发人员还没有改动吧。<br>
 
 ### 如果你使用NNDC数据库，请访问：
 下载需要代理：[NNDC_1.0](https://anl.app.box.com/s/a6sw2cep34wlz6b9i9jwiotaqoayxcxt)  [NNDC_2.x](https://anl.app.box.com/s/snrluuy79o2fffpvpng9bsuis5kl811d)<br>
