@@ -6,8 +6,6 @@
 
 <h1>目录</h1>
 
-[1.Home](https://github.com/t2015q/OpenMC-Users-Guide/wiki)<br>
-
 [2.Compile and install 编译与安装](https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install)<br>
 
 [3. Get Cross Section Library 获得截面数据库](https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library)<br>
