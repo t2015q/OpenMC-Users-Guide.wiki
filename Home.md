@@ -2,6 +2,7 @@
 
 #### 如果你是Github的用户，请帮我按个赞，谢谢>>>><strong>[Star](https://github.com/t2015q/OpenMC-Users-Guide/stargazers)</strong><<<<<br>
 
+[为什么写OpenMC教程](https://github.com/t2015q/OpenMC-Users-Guide#openmc_users_guide)
 
 <h1>目录</h1>
 
