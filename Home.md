@@ -7,23 +7,23 @@
 
 [1.Home](https://github.com/t2015q/OpenMC-Users-Guide/wiki)<br>
 
-[2.Compile and install](https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install)<br>
+[2.Compile and install 编译与安装](https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install)<br>
 
-[3. Get Cross Section Library](https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library)<br>
+[3. Get Cross Section Library 获得截面数据库](https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library)<br>
 
-[4. Materials.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml)<br>
+[4. Materials.xml 材料卡](https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml)<br>
 
-[5. Geometry.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml)<br>
+[5. Geometry.xml 几何卡](https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml)<br>
 
-[6. Settings.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml)<br>
+[6. Settings.xml 中子源卡](https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml)<br>
 
-[7. Plots.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/7.-Plots.xml)<br>
+[7. Plots.xml 成图卡](https://github.com/t2015q/OpenMC-Users-Guide/wiki/7.-Plots.xml)<br>
 
-[8. Tallies.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml)<br>
+[8. Tallies.xml 计数卡](https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml)<br>
 
 [9. Examples](https://github.com/t2015q/OpenMC-Users-Guide/wiki/9.-Examples)<br>
 
-[Troubleshooting](https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting) <br>
+[Troubleshooting 问题与解答](https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting) <br>
 
 
 
