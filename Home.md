@@ -37,6 +37,6 @@
 2019.2.21 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml">Material.xml</a> 教程。<br>
 2019.2.22  添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml">Geometry.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml">Settings.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml">Tallies.xml </a>教程。<br>
 2019.2.24 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting">Troubleshooting</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library">Get Cross Sections Library </a>教程。<br>
-2019.03.14 添加“写这个教程的原因”。另外我发现openmc官网的主页有改动，新手接触openmc时候要注意这个问题。
+2019.03.14 添加“俺为什么写这个教程”。另外我发现openmc官网的主页有改动，新手接触openmc时候要注意这个问题。<br>
 
 <h3>其他部分请耐心等待。</h3>
