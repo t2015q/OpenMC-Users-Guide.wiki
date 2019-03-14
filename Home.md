@@ -3,9 +3,32 @@
 #### 如果你是Github的用户，请帮我按个赞，谢谢>>>><strong>[Star](https://github.com/t2015q/OpenMC-Users-Guide/stargazers)</strong><<<<<br>
 
 
+<h1>目录</h1>
+
+[1.Home](https://github.com/t2015q/OpenMC-Users-Guide/wiki)<br>
+
+[2.Compile and install](https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install)<br>
+
+[3. Get Cross Section Library](https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library)<br>
+
+[4. Materials.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml)<br>
+
+[5. Geometry.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml)<br>
+
+[6. Settings.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml)<br>
+
+[7. Plots.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/7.-Plots.xml)<br>
+
+[8. Tallies.xml](https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml)<br>
+
+[9. Examples](https://github.com/t2015q/OpenMC-Users-Guide/wiki/9.-Examples)<br>
+
+[Troubleshooting](https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting) <br>
 
 
-<h1>日记</h1>
+
+
+<h2>日记</h2>
    保罗在2019.2.13这段时间对openmc的脚本做了一些改进，其中删除了“openmc-get-*”的脚本，不过用户不必担心，这些更改只会用在更高版本中，0.10.0不会影响。<br><br>
 请访问openMC的<a href="https://openmc.mcs.anl.gov/other-data-libraries">新网站:</a>
    可以下载到openMC可执行的JEFF3.2数据库,不过需要代理。<br><br>
@@ -14,4 +37,4 @@
 2019.2.21 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/4.Materials.xml">Material.xml</a> 教程。<br>
 2019.2.22  添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/5.Geometry.xml">Geometry.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/6.Settings.xml">Settings.xml</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/8.-Tallies.xml">Tallies.xml </a>教程。<br>
 2019.2.24 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting">Troubleshooting</a>、<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/3.Get-Cross-Section-Library">Get Cross Sections Library </a>教程。<br>
-<h2>其他部分请耐心等待。</h2>
+<h3>其他部分请耐心等待。</h3>
