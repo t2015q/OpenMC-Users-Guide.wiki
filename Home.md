@@ -26,7 +26,6 @@
 [Troubleshooting 问题与解答](https://github.com/t2015q/OpenMC-Users-Guide/wiki/Troubleshooting) <br>
 
 
-https://openmc.org/lanl-data-libraries/
 
 <h2>日记</h2>
    保罗在2019.2.13这段时间对openmc的脚本做了一些改进，其中删除了“openmc-get-*＊＊”的脚本，不过用户不必担心，这些更改只会用在更高版本中，0.10.0不会影响。至于想自己折腾如何转化，生成截面库的脚本，保罗放在这个<a href="https://github.com/openmc-dev/data">库路径</a> <br><br>
