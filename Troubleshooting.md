@@ -36,7 +36,7 @@
 
 ## 设置Ubuntu的代理
 假如你是在虚拟系统使用Ubuntu，以下方法可以帮你设置代理：<br>
-查看 :[链接1](https://github.com/2015105133/twitter_guide/blob/master/twitter.pdf)  [链接2](http://www.zhimengzhe.com/linux/269426.html) <br><br>
+查看 :[文档](https://github.com/2015105133/twitter_guide/blob/master/twitter.pdf)，虽然扯远了，但能实现功能  <br><br>
 
 寻找免费的Shadowsocks节点，请访问：[ss账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)<br><br>
 如何使用和下载Shadowsocks？请访问：[shadowsocks](https://github.com/shadowsocks/shadowsocks-windows/wiki/Shadowsocks-Windows-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)<br><br>
