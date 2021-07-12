@@ -32,5 +32,5 @@
 请访问openMC的<a href="https://openmc.org">新网站:</a>
    可以下载到openMC可执行的JEFF3.2数据库。<br><br>
 
-2020.01.17 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install">openMC0.10.0的编译安装教程</a>，本科期间完成的<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/9.-Examples">30道建模习题</a>，希望能帮到你。<br>
+2020.01.17 添加<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/2.Compile-and-install">openMC0.10.0的编译安装教程</a>，本科期间完成的<a href="https://github.com/t2015q/OpenMC-Users-Guide/wiki/9.-Examples">30道建模习题</a>。<br>
 
